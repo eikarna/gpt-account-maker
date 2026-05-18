@@ -1,0 +1,17 @@
+{
+  "password": "@Bromaker88",
+  "batchSize": 5,
+  "otp": {
+    "timeout": 90000,
+    "pollInterval": 4000
+  },
+  "account": {
+    "apiUrl": "https://mail.gopretstudio.com",
+    "apiKey": "GOMAIL-FqcmbaAGbPnwHIxKElNq"
+  },
+  "paths": {
+    "accounts": "./data/accounts.json",
+    "result": "./data/result.txt",
+    "emailDb": "./data/email-db.json"
+  }
+}
